@@ -1,0 +1,95 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Black+Ops+One&family=Bungee&family=Isometra&family=Metal&family=Oswald:wght@200..700&family=Public+Sans:ital,wght@0,100..900;1,100..900&family=Redaction:ital,wght@0,400;0,700;1,400&display=swap');
+
+.background{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.calculator{
+    width: 35%;
+    height: 90%;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.07) 0px 1px 2px, rgba(0, 0, 0, 0.07) 0px 2px 4px, rgba(0, 0, 0, 0.07) 0px 4px 8px, rgba(0, 0, 0, 0.07) 0px 8px 16px, rgba(0, 0, 0, 0.07) 0px 16px 32px, rgba(0, 0, 0, 0.07) 0px 32px 64px;
+    position: relative;
+}
+
+h1{
+    position: absolute;
+    top: 20px;
+    left: 50px;
+    font-size: 20px;
+    font-family: "Black Ops One", system-ui;
+    font-weight: bold;
+    letter-spacing: 1px;
+    
+}
+
+.display_frame{
+    width: 80%;
+    height: 15%;
+    border-radius: 5px;
+    margin: 13% 10%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset; 
+}
+
+input{
+    width: 90%;
+    height: 50%;
+    border-style: none;
+    position: absolute;
+    display: flex;
+    outline: none;
+    font-size: 40px;
+    text-align: right;
+    font-weight: bold;
+    color: rgb(102, 101, 101);
+    border-radius: 3px;
+}
+
+.function{
+    width: 80%;
+    height: 63%;
+    margin: -5% 10%;
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 22%);
+    
+}
+
+button{
+    border-radius: 10px;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 0.0625em 0.0625em, rgba(0, 0, 0, 0.25) 0px 0.125em 0.5em, rgba(255, 255, 255, 0.1) 0px 0px 0px 1px inset;
+    border-style: none;
+    font-size: 30px;
+    font-weight: bold;
+     
+}
+
+.cancel{
+    background-color: red;
+    color: white;
+}
+
+.symbol{
+    background-color: black;
+    color: white;
+}
+
+.equal{
+    background-color: rgb(149, 149, 149);
+}
